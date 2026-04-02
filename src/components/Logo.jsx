@@ -1,8 +1,9 @@
 import React from 'react'
+import logo from '../assets/BlogApp-Logo.png';
 
-function Logo({width = '100px'}) {
+function Logo() {
   return (
-    <div>Logo</div>
+    <div><img src={logo} alt="logo" className='w-24'/></div>
   )
 }
 

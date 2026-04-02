@@ -1,8 +1,23 @@
-# React + Vite
+Blog Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Blog App built with React, Tailwind CSS, and Appwrite (backend as a service). It allows users to write, manage, and explore blog posts, while admins can control and moderate content via a dedicated panel.
 
-Currently, two official plugins are available:
+🚀 Features
+Authentication (Login / Signup)
+Admin Panel for managing blogs
+Create, Edit, Delete Blogs
+View all posts
+Image upload support
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+🛠️ Tech Stack
+React.js
+Tailwind CSS
+Appwrite (Auth, Database, Storage)
+
+
+⚙️ Setup
+git clone <https://github.com/AleenaKhan-Er/Blog-WebApp.git>
+cd blog-app
+npm install
+npm run dev
